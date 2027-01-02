@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 746" role="img" aria-labelledby="t">
+<title id="t">How intentbox works: the planner turns your request into permissions, the Linux kernel holds the agent to them, and a check and a gateway compare its work with the request</title>
+<style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}.t{font-size:19px;font-weight:700}.s{font-size:15px}.h{font-size:19px;font-weight:700;text-anchor:start}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0b1a12"/></marker></defs>
+<rect width="960" height="746" rx="20" fill="#fff"/>
+<rect x="40" y="30" width="240" height="66" rx="10" fill="#fff" stroke="#0b1a12" stroke-width="2"/>
+<text x="160.0" y="59.0" class="t" fill="#0b1a12">Your request</text>
+<text x="160.0" y="80.0" class="s" fill="#0b1a12">what you type</text>
+<rect x="400" y="30" width="240" height="66" rx="10" fill="#00a86b" stroke="#0b1a12" stroke-width="2"/>
+<text x="520.0" y="59.0" class="t" fill="#0b1a12">Planner</text>
+<text x="520.0" y="80.0" class="s" fill="#0b1a12">what the task needs</text>
+<path d="M280 63H394" fill="none" stroke="#0b1a12" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M520 96V144" fill="none" stroke="#0b1a12" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="532" y="126" class="s" style="text-anchor:start" fill="#0b1a12">permissions</text>
+<rect x="40" y="150" width="880" height="330" rx="16" fill="#ffd6e0" stroke="#00a86b" stroke-width="8"/>
+<text x="66" y="188" class="h" fill="#0b1a12">Linux kernel: limits what the agent can open, change and reach</text>
+<rect x="66" y="206" width="268" height="62" rx="10" fill="#0b1a12" stroke="#0b1a12" stroke-width="2"/>
+<text x="200.0" y="233.0" class="t" fill="#fff">Namespaces</text>
+<text x="200.0" y="254.0" class="s" fill="#fff">its own private view</text>
+<rect x="346" y="206" width="268" height="62" rx="10" fill="#0b1a12" stroke="#0b1a12" stroke-width="2"/>
+<text x="480.0" y="233.0" class="t" fill="#fff">Landlock</text>
+<text x="480.0" y="254.0" class="s" fill="#fff">only allowed files</text>
+<rect x="626" y="206" width="268" height="62" rx="10" fill="#0b1a12" stroke="#0b1a12" stroke-width="2"/>
+<text x="760.0" y="233.0" class="t" fill="#fff">Seccomp</text>
+<text x="760.0" y="254.0" class="s" fill="#fff">no dangerous requests</text>
+<rect x="66" y="318" width="230" height="70" rx="10" fill="#fff" stroke="#0b1a12" stroke-width="2"/>
+<text x="181.0" y="349.0" class="t" fill="#0b1a12">Working copy</text>
+<text x="181.0" y="370.0" class="s" fill="#0b1a12">of your files</text>
+<rect x="365" y="318" width="230" height="70" rx="10" fill="#fff" stroke="#0b1a12" stroke-width="2"/>
+<text x="480.0" y="349.0" class="t" fill="#0b1a12">AI agent</text>
+<text x="480.0" y="370.0" class="s" fill="#0b1a12">does the work</text>
+<rect x="664" y="318" width="230" height="70" rx="10" fill="#fff" stroke="#0b1a12" stroke-width="2"/>
+<text x="779.0" y="349.0" class="t" fill="#0b1a12">Your logins</text>
+<text x="779.0" y="370.0" class="s" fill="#0b1a12">hidden</text>
+<path d="M365 353H302" fill="none" stroke="#0b1a12" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="333" y="343" class="s" style="text-anchor:middle" fill="#0b1a12">edits</text>
+<path d="M595 353H658" stroke="#0b1a12" stroke-width="2.5" stroke-dasharray="4 6"/><path d="M618 343l18 20M636 343l-18 20" stroke="#b3122f" stroke-width="4"/>
+<path d="M181 388V514" fill="none" stroke="#0b1a12" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="193" y="440" class="s" style="text-anchor:start" fill="#0b1a12">when done</text>
+<path d="M480 388V440H779V514" fill="none" stroke="#0b1a12" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="630" y="430" class="s" style="text-anchor:middle" fill="#0b1a12">sends or visits</text>
+<rect x="66" y="520" width="230" height="66" rx="10" fill="#00a86b" stroke="#0b1a12" stroke-width="2"/>
+<text x="181.0" y="549.0" class="t" fill="#0b1a12">Check</text>
+<text x="181.0" y="570.0" class="s" fill="#0b1a12">does it fit the request?</text>
+<rect x="664" y="520" width="230" height="66" rx="10" fill="#00a86b" stroke="#0b1a12" stroke-width="2"/>
+<text x="779.0" y="549.0" class="t" fill="#0b1a12">Gateway</text>
+<text x="779.0" y="570.0" class="s" fill="#0b1a12">checks what goes out</text>
+<rect x="365" y="520" width="230" height="66" rx="10" fill="#ffe27a" stroke="#0b1a12" stroke-width="2"/>
+<text x="480.0" y="549.0" class="t" fill="#0b1a12">You decide</text>
+<text x="480.0" y="570.0" class="s" fill="#0b1a12">if it does not fit</text>
+<path d="M296 553H359" fill="none" stroke="#0b1a12" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M664 553H601" fill="none" stroke="#0b1a12" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M181 586V644" fill="none" stroke="#0b1a12" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="193" y="620" class="s" style="text-anchor:start" fill="#0b1a12">fits</text>
+<path d="M779 586V644" fill="none" stroke="#0b1a12" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="791" y="620" class="s" style="text-anchor:start" fill="#0b1a12">fits</text>
+<rect x="66" y="650" width="230" height="66" rx="10" fill="#fff" stroke="#0b1a12" stroke-width="2"/>
+<text x="181.0" y="679.0" class="t" fill="#0b1a12">Your real files</text>
+<text x="181.0" y="700.0" class="s" fill="#0b1a12">undo available</text>
+<rect x="664" y="650" width="230" height="66" rx="10" fill="#fff" stroke="#0b1a12" stroke-width="2"/>
+<text x="779.0" y="679.0" class="t" fill="#0b1a12">Internet</text>
+<text x="779.0" y="700.0" class="s" fill="#0b1a12">sites and email</text>
+</svg>

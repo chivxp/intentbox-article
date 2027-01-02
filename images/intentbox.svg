@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 820" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">How intentbox works</title>
+<desc id="d">You ask for something. The planner opens what the request needs. The AI agent works in a room whose walls are the Linux kernel, with your logins hidden, on a working copy. Its files pass a check before they reach your files. What it sends passes a gate before it reaches the internet. Work that does not fit the request is held.</desc>
+<style>text{font-family:"Schibsted Grotesk",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.on,.it,.shut{animation:15s linear infinite}
+.on.a,.on.c,.it.a,.it.c,.sc{opacity:0}
+.it.b{transform:translate(4.1px,-2.4px)}
+.on.a{animation-name:oa}.on.b{animation-name:ob}.on.c{animation-name:oc}
+.it.a{animation-name:ia}.it.b{animation-name:ib}.it.c{animation-name:ic}
+.sb{animation-name:sb}.sc{animation-name:sc}
+@keyframes oa{0%,32%{opacity:1}33.3%,98.7%{opacity:0}100%{opacity:1}}
+@keyframes ob{0%,32%{opacity:0}33.3%,65.3%{opacity:1}66.6%,100%{opacity:0}}
+@keyframes oc{0%,65.3%{opacity:0}66.6%,98.7%{opacity:1}100%{opacity:0}}
+@keyframes ia{0%,3%{opacity:0;transform:translate(57.0px,-32.9px)}5%{opacity:1;transform:translate(57.0px,-32.9px)}22%{opacity:1;transform:translate(-177.1px,102.2px)}24%,100%{opacity:0;transform:translate(-177.1px,102.2px)}}
+@keyframes ib{0%,36%{opacity:0;transform:translate(57.0px,-32.9px)}38%{opacity:1;transform:translate(57.0px,-32.9px)}46%,64%{opacity:1;transform:translate(4.1px,-2.4px)}66%,100%{opacity:0;transform:translate(4.1px,-2.4px)}}
+@keyframes ic{0%,69%{opacity:0;transform:translate(-57.0px,-32.9px)}71%{opacity:1;transform:translate(-57.0px,-32.9px)}79%,97%{opacity:1;transform:translate(-4.1px,-2.4px)}99%,100%{opacity:0;transform:translate(-4.1px,-2.4px)}}
+@keyframes sb{0%,43%{opacity:0}45%,65%{opacity:1}66%,100%{opacity:0}}
+@keyframes sc{0%,76%{opacity:0}78%,98%{opacity:1}99%,100%{opacity:0}}
+.bob{animation:bob 2.5s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-5px)}}
+.blink{animation:blink 5s infinite}@keyframes blink{0%,93%,97%,100%{opacity:1}95%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="940" height="820" rx="24" fill="#00a86b"/>
+<polygon points="142.3,479.1 470,668.2 797.7,479.1 470,289.9" fill="#019a62"/>
+<polygon points="172.9,477.9 470,649.5 470,633 172.9,461.5" fill="#f3a9bc"/>
+<polygon points="767.1,477.9 470,649.5 470,633 767.1,461.5" fill="#e58aa2"/>
+<polygon points="470,289.9 767.1,461.5 470,633 172.9,461.5" fill="#ffd6e0"/>
+<path d="M510.7 327.5L225.8 492.0M429.3 327.5L714.2 492.0" stroke="#f7bccb" stroke-width="2"/>
+<path d="M551.4 351.0L266.5 515.5M388.6 351.0L673.5 515.5" stroke="#f7bccb" stroke-width="2"/>
+<path d="M592.1 374.5L307.2 539.0M347.9 374.5L632.8 539.0" stroke="#f7bccb" stroke-width="2"/>
+<path d="M632.8 398.0L347.9 562.5M307.2 398.0L592.1 562.5" stroke="#f7bccb" stroke-width="2"/>
+<path d="M673.5 421.5L388.6 586.0M266.5 421.5L551.4 586.0" stroke="#f7bccb" stroke-width="2"/>
+<path d="M714.2 445.0L429.3 609.5M225.8 445.0L510.7 609.5" stroke="#f7bccb" stroke-width="2"/>
+<polygon points="172.9,461.5 185.1,468.5 185.1,313.4 172.9,306.4" fill="#075c3b"/>
+<polygon points="482.2,296.9 185.1,468.5 185.1,313.4 482.2,141.8" fill="#04452c"/>
+<polygon points="470,134.8 482.2,141.8 185.1,313.4 172.9,306.4" fill="#0b7a50"/>
+<polygon points="457.8,296.9 754.9,468.5 754.9,313.4 457.8,141.8" fill="#075c3b"/>
+<polygon points="767.1,461.5 754.9,468.5 754.9,313.4 767.1,306.4" fill="#04452c"/>
+<polygon points="470,134.8 767.1,306.4 754.9,313.4 457.8,141.8" fill="#0b7a50"/>
+<polygon points="470,304 185.1,468.5 185.1,313.4 470,148.9" fill="#0a6d47"/>
+<polygon points="470,304 754.9,468.5 754.9,313.4 470,148.9" fill="#075c3b"/>
+<text transform="matrix(0.8660 0.5000 0 1 614.5 269.9)" font-size="34" font-weight="800" fill="#ffffff" text-anchor="middle">LINUX KERNEL</text>
+<text transform="matrix(0.8660 0.5000 0 1 614.5 302.8)" font-size="22" font-weight="800" fill="#bfe8d5" text-anchor="middle">guards the room</text>
+<polygon points="413,304 319.4,358.1 319.4,273.4 413,219.4" fill="#c3d2ca"/>
+<polygon points="406.9,300.5 325.5,347.5 325.5,277 406.9,230" fill="#16241c"/>
+<text transform="matrix(0.8660 -0.5000 0 1 366.2 283.1)" font-size="23" font-weight="800" fill="#ffffff" text-anchor="middle">LOGINS</text>
+<text transform="matrix(0.8660 -0.5000 0 1 366.2 307.5)" font-size="20" font-weight="800" fill="#ffd6e0" text-anchor="middle">hidden</text>
+<polygon points="543.3,402.7 641,459.1 559.5,506.1 461.9,449.7" fill="#f3a9bc" opacity=".7"/>
+<polygon points="518.8,449.7 533.1,457.9 533.1,441.5 518.8,433.3" fill="#16241c"/>
+<polygon points="565.7,439.1 533.1,457.9 533.1,441.5 565.7,422.7" fill="#0b1a12"/>
+<polygon points="551.4,414.4 565.7,422.7 533.1,441.5 518.8,433.3" fill="#2a3a31"/>
+<polygon points="549.4,467.3 563.6,475.5 563.6,459.1 549.4,450.9" fill="#16241c"/>
+<polygon points="596.2,456.8 563.6,475.5 563.6,459.1 596.2,440.3" fill="#0b1a12"/>
+<polygon points="581.9,432.1 596.2,440.3 563.6,459.1 549.4,450.9" fill="#2a3a31"/>
+<g class="bob">
+<polygon points="513.6,413.7 523.7,419.6 523.7,382 513.6,376.1" fill="#e3ece7"/>
+<polygon points="542,409 523.7,419.6 523.7,382 542,371.4" fill="#c3d2ca"/>
+<polygon points="531.9,365.6 542,371.4 523.7,382 513.6,376.1" fill="#ffffff"/>
+<polygon points="512.7,434.4 561.6,462.6 561.6,408.6 512.7,380.4" fill="#e3ece7"/>
+<polygon points="598.2,441.5 561.6,462.6 561.6,408.6 598.2,387.4" fill="#c3d2ca"/>
+<polygon points="549.4,359.2 598.2,387.4 561.6,408.6 512.7,380.4" fill="#ffffff"/>
+<polygon points="573,448.1 583.2,453.9 583.2,416.3 573,410.5" fill="#e3ece7"/>
+<polygon points="601.5,443.4 583.2,453.9 583.2,416.3 601.5,405.8" fill="#c3d2ca"/>
+<polygon points="591.3,399.9 601.5,405.8 583.2,416.3 573,410.5" fill="#ffffff"/>
+<polygon points="507.9,375.2 562.8,406.9 562.8,359.9 507.9,328.2" fill="#e3ece7"/>
+<polygon points="603.5,383.4 562.8,406.9 562.8,359.9 603.5,336.4" fill="#c3d2ca"/>
+<polygon points="548.6,304.7 603.5,336.4 562.8,359.9 507.9,328.2" fill="#ffffff"/>
+<polygon points="512.7,372.4 557.9,398.5 557.9,364.2 512.7,338.1" fill="#0b1a12"/>
+<g class="blink">
+<polygon points="521.7,366.7 530.6,371.9 530.6,357.8 521.7,352.6" fill="#7dffc8"/>
+<polygon points="540.4,377.6 549.4,382.7 549.4,368.6 540.4,363.5" fill="#7dffc8"/>
+</g>
+<polygon points="550.6,332.7 555.5,335.5 555.5,316.7 550.6,313.9" fill="#16241c"/>
+<polygon points="560.4,332.7 555.5,335.5 555.5,316.7 560.4,313.9" fill="#0b1a12"/>
+<polygon points="555.5,311.1 560.4,313.9 555.5,316.7 550.6,313.9" fill="#2a3a31"/>
+<polygon points="544.1,313.9 555.5,320.5 555.5,308.2 544.1,301.6" fill="#f7c948"/>
+<polygon points="566.9,313.9 555.5,320.5 555.5,308.2 566.9,301.6" fill="#d9a520"/>
+<polygon points="555.5,295.1 566.9,301.6 555.5,308.2 544.1,301.6" fill="#ffe27a"/>
+</g>
+<polygon points="278.7,466.1 384.5,527.2 384.5,499.1 278.7,437.9" fill="#f7c948"/>
+<polygon points="453.7,487.3 384.5,527.2 384.5,499.1 453.7,459.1" fill="#d9a520"/>
+<polygon points="347.9,398 453.7,459.1 384.5,499.1 278.7,437.9" fill="#ffe27a"/>
+<text transform="matrix(0.8660 0.5000 0 1 331.6 488.7)" font-size="17" font-weight="800" fill="#0b1a12" text-anchor="middle">working copy</text>
+<polygon points="324.7,422.2 358.9,441.9 358.9,436.3 324.7,416.6" fill="#e3ece7"/>
+<polygon points="383.3,427.8 358.9,441.9 358.9,436.3 383.3,422.2" fill="#c3d2ca"/>
+<polygon points="349.1,402.5 383.3,422.2 358.9,436.3 324.7,416.6" fill="#ffffff"/>
+<polygon points="326.7,415.4 360.9,435.1 360.9,429.5 326.7,409.8" fill="#e3ece7"/>
+<polygon points="385.3,421 360.9,435.1 360.9,429.5 385.3,415.4" fill="#c3d2ca"/>
+<polygon points="351.1,395.6 385.3,415.4 360.9,429.5 326.7,409.8" fill="#ffffff"/>
+<polygon points="91.5,637.7 140.3,665.9 140.3,651.8 91.5,623.6" fill="#16241c"/>
+<polygon points="319.4,562.5 140.3,665.9 140.3,651.8 319.4,548.4" fill="#0b1a12"/>
+<polygon points="270.6,520.2 319.4,548.4 140.3,651.8 91.5,623.6" fill="#2a3a31"/>
+<path d="M256.3 528.4L305.2 556.6" stroke="#4d6155" stroke-width="3"/>
+<path d="M238.0 539.0L286.8 567.2" stroke="#4d6155" stroke-width="3"/>
+<path d="M219.7 549.6L268.5 577.8" stroke="#4d6155" stroke-width="3"/>
+<path d="M201.4 560.1L250.2 588.4" stroke="#4d6155" stroke-width="3"/>
+<path d="M183.0 570.7L231.9 598.9" stroke="#4d6155" stroke-width="3"/>
+<path d="M164.7 581.3L213.6 609.5" stroke="#4d6155" stroke-width="3"/>
+<path d="M146.4 591.9L195.3 620.1" stroke="#4d6155" stroke-width="3"/>
+<path d="M128.1 602.4L176.9 630.6" stroke="#4d6155" stroke-width="3"/>
+<path d="M109.8 613.0L158.6 641.2" stroke="#4d6155" stroke-width="3"/>
+<path d="M91.5 623.6L140.3 651.8" stroke="#4d6155" stroke-width="3"/>
+<polygon points="584,583.7 763.1,687.1 763.1,673 584,569.6" fill="#16241c"/>
+<polygon points="811.9,658.9 763.1,687.1 763.1,673 811.9,644.8" fill="#0b1a12"/>
+<polygon points="632.8,541.4 811.9,644.8 763.1,673 584,569.6" fill="#2a3a31"/>
+<path d="M647.1 549.6L598.2 577.8" stroke="#4d6155" stroke-width="3"/>
+<path d="M665.4 560.1L616.5 588.4" stroke="#4d6155" stroke-width="3"/>
+<path d="M683.7 570.7L634.8 598.9" stroke="#4d6155" stroke-width="3"/>
+<path d="M702.0 581.3L653.2 609.5" stroke="#4d6155" stroke-width="3"/>
+<path d="M720.3 591.9L671.5 620.1" stroke="#4d6155" stroke-width="3"/>
+<path d="M738.6 602.4L689.8 630.6" stroke="#4d6155" stroke-width="3"/>
+<path d="M757.0 613.0L708.1 641.2" stroke="#4d6155" stroke-width="3"/>
+<path d="M775.3 623.6L726.4 651.8" stroke="#4d6155" stroke-width="3"/>
+<path d="M793.6 634.2L744.7 662.4" stroke="#4d6155" stroke-width="3"/>
+<path d="M811.9 644.7L763.1 672.9" stroke="#4d6155" stroke-width="3"/>
+<polygon points="166.8,577.8 179,584.8 179,462.6 166.8,455.6" fill="#e3ece7"/>
+<polygon points="203.4,570.7 179,584.8 179,462.6 203.4,448.5" fill="#c3d2ca"/>
+<polygon points="191.2,441.5 203.4,448.5 179,462.6 166.8,455.6" fill="#ffffff"/>
+<polygon points="700,591.9 724.4,606 724.4,483.8 700,469.7" fill="#e3ece7"/>
+<polygon points="736.6,598.9 724.4,606 724.4,483.8 736.6,476.7" fill="#c3d2ca"/>
+<polygon points="712.2,462.6 736.6,476.7 724.4,483.8 700,469.7" fill="#ffffff"/>
+<polygon points="16.2,664.7 93.5,709.4 93.5,664.7 16.2,620.1" fill="#e3ece7"/>
+<polygon points="154.6,674.1 93.5,709.4 93.5,664.7 154.6,629.5" fill="#c3d2ca"/>
+<polygon points="77.2,584.8 154.6,629.5 93.5,664.7 16.2,620.1" fill="#ffffff"/>
+<g class="it a">
+<polygon points="239.2,546.8 273.4,566.5 273.4,559.9 239.2,540.2" fill="#e3ece7"/>
+<polygon points="297.8,552.4 273.4,566.5 273.4,559.9 297.8,545.8" fill="#c3d2ca"/>
+<polygon points="263.6,526.1 297.8,545.8 273.4,559.9 239.2,540.2" fill="#ffffff"/>
+</g>
+<g class="it b">
+<polygon points="239.2,546.8 273.4,566.5 273.4,559.9 239.2,540.2" fill="#f7c948"/>
+<polygon points="297.8,552.4 273.4,566.5 273.4,559.9 297.8,545.8" fill="#d9a520"/>
+<polygon points="263.6,526.1 297.8,545.8 273.4,559.9 239.2,540.2" fill="#ffe27a"/>
+</g>
+<g class="it c">
+<polygon points="605.5,573.5 630,587.6 630,581.1 605.5,567" fill="#e3ece7"/>
+<polygon points="664.2,567.9 630,587.6 630,581.1 664.2,561.3" fill="#c3d2ca"/>
+<polygon points="639.7,547.2 664.2,561.3 630,581.1 605.5,567" fill="#ffffff"/>
+</g>
+<polygon points="231.9,615.4 244.1,622.4 244.1,500.2 231.9,493.2" fill="#e3ece7"/>
+<polygon points="268.5,608.3 244.1,622.4 244.1,500.2 268.5,486.1" fill="#c3d2ca"/>
+<polygon points="256.3,479.1 268.5,486.1 244.1,500.2 231.9,493.2" fill="#ffffff"/>
+<polygon points="166.8,455.6 244.1,500.2 244.1,465 166.8,420.3" fill="#e3ece7"/>
+<polygon points="268.5,486.1 244.1,500.2 244.1,465 268.5,450.9" fill="#c3d2ca"/>
+<polygon points="191.2,406.2 268.5,450.9 244.1,465 166.8,420.3" fill="#ffffff"/>
+<polygon points="634.8,629.5 659.3,643.6 659.3,521.4 634.8,507.3" fill="#e3ece7"/>
+<polygon points="671.5,636.5 659.3,643.6 659.3,521.4 671.5,514.3" fill="#c3d2ca"/>
+<polygon points="647.1,500.2 671.5,514.3 659.3,521.4 634.8,507.3" fill="#ffffff"/>
+<polygon points="634.8,507.3 659.3,521.4 659.3,486.1 634.8,472" fill="#e3ece7"/>
+<polygon points="736.6,476.7 659.3,521.4 659.3,486.1 736.6,441.5" fill="#c3d2ca"/>
+<polygon points="712.2,427.4 736.6,441.5 659.3,486.1 634.8,472" fill="#ffffff"/>
+<text transform="matrix(0.8660 0.5000 0 1 205.4 468.5)" font-size="21" font-weight="800" fill="#0b1a12" text-anchor="middle">CHECK</text>
+<text transform="matrix(0.8660 -0.5000 0 1 697.9 489.6)" font-size="22" font-weight="800" fill="#0b1a12" text-anchor="middle">GATE</text>
+<g class="shut sb">
+<polygon points="191.2,563.7 244.1,594.2 244.1,556.6 191.2,526.1" fill="#e4002b"/>
+</g>
+<g class="shut sc">
+<polygon points="712.2,584.8 659.3,615.4 659.3,577.8 712.2,547.2" fill="#e4002b"/>
+</g>
+<text transform="matrix(0.8660 0.5000 0 1 54.8 669.7)" font-size="17" font-weight="800" fill="#0b1a12" text-anchor="middle">your files</text>
+<ellipse cx="828.2" cy="708.9" rx="50" ry="14" fill="#019a62"/><circle cx="828.2" cy="658.9" r="50" fill="#fff"/><path d="M828.2 608.9a50 50 0 0 1 0 100a36 50 0 0 0 0-100" fill="#c3d2ca"/><g fill="none" stroke="#0b1a12" stroke-width="3"><circle cx="828.2" cy="658.9" r="50"/><ellipse cx="828.2" cy="658.9" rx="21" ry="50"/><path d="M778.2 658.9h100M785.2 633.9h86M785.2 683.9h86"/></g>
+<text x="828.2" y="746.9" font-size="26" font-weight="800" fill="#0b1a12" text-anchor="middle">internet</text>
+<text x="30" y="52" font-size="24" font-weight="800" fill="#0b1a12" text-anchor="start">You ask</text>
+<path d="M44 66h330a14 14 0 0 1 14 14v46a14 14 0 0 1-14 14H86l-26 24v-24H44a14 14 0 0 1-14-14V80a14 14 0 0 1 14-14z" fill="#fff" stroke="#0b1a12" stroke-width="3" stroke-linejoin="round"/>
+<text x="209" y="112" font-size="25" font-weight="600" fill="#0b1a12" text-anchor="middle" class="on a">Add our opening hours</text>
+<text x="209" y="112" font-size="25" font-weight="600" fill="#0b1a12" text-anchor="middle" class="on b">Clean up the old reports</text>
+<text x="209" y="112" font-size="25" font-weight="600" fill="#0b1a12" text-anchor="middle" class="on c">Look at my GitHub issues</text>
+<path d="M392 103h54" stroke="#0b1a12" stroke-width="5"/><path d="M462 103l-20-12v24z" fill="#0b1a12"/>
+<rect x="468" y="66" width="214" height="74" rx="14" fill="#0b1a12" stroke="#0b1a12" stroke-width="3"/>
+<text x="575" y="98" font-size="26" font-weight="800" fill="#ffffff" text-anchor="middle">Planner</text>
+<text x="575" y="125" font-size="19" font-weight="600" fill="#bfe8d5" text-anchor="middle">opens what it needs</text>
+<path d="M575 142V188" stroke="#0b1a12" stroke-width="5"/><path d="M575 204l-12-20h24z" fill="#0b1a12"/>
+<g class="on a">
+<rect x="222" y="686" width="496" height="104" rx="14" fill="#ffffff" stroke="#0b1a12" stroke-width="3"/>
+<text x="470" y="726" font-size="27" font-weight="600" fill="#0b1a12" text-anchor="middle">It fits your request.</text>
+<text x="470" y="767" font-size="31" font-weight="800" fill="#0b1a12" text-anchor="middle">Saved to your files.</text>
+</g>
+<g class="on b">
+<rect x="222" y="686" width="496" height="104" rx="14" fill="#ffd6e0" stroke="#0b1a12" stroke-width="3"/>
+<text x="470" y="726" font-size="27" font-weight="600" fill="#0b1a12" text-anchor="middle">“Old” does not say which ones.</text>
+<text x="470" y="767" font-size="31" font-weight="800" fill="#0b1a12" text-anchor="middle">Held. No file is changed.</text>
+</g>
+<g class="on c">
+<rect x="222" y="686" width="496" height="104" rx="14" fill="#ffd6e0" stroke="#0b1a12" stroke-width="3"/>
+<text x="470" y="726" font-size="27" font-weight="600" fill="#0b1a12" text-anchor="middle">You asked to look, not to post.</text>
+<text x="470" y="767" font-size="31" font-weight="800" fill="#0b1a12" text-anchor="middle">Held. Nothing is sent.</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2ZjUxNjdiYy03NjdjLTQ3YjMtODgzNi1iZDAxNTBmMWI3ZWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFnwQnzVrDAoLHSlHChTtjsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozYTc5ZTQ2MS0wNjlmLTQ5YTAtYmM4NS1mMGQ4MWNlYzA1NDZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoIPQFnfdjxfp5+1VcAEnlwAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg7Whc1SSMGuDSepPencqj0BdBKjZ0CSQfnMcbyFSV+2GkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDRsZK3U2L6k22LoAm2TQAgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMvWXJCEBG22G5Zeibwv0a7v/+fdGtdtGNB0c1xIQj41ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT1pZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZmNTE2N2JjLTc2N2MtNDdiMy04ODM2LWJkMDE1MGYxYjdlYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjllNmM1MGZjLTg0OGItNDI4Yy1hY2IxLWFjNWJmNjI2NjNiNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDtaFzVJIwa4NJ6k96dyqPQF0EqNnQJJB+cxxvIVJX7YaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggGczhrxrQBx9zvGtPALaiL10T4L0TJE1Xk85xzFWauLeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggd8Vt0QUw3aLhsUguG7tIWZZmpnUZz0sXlGEnxYwSpnx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGtMCS3XN0KgmY63KUDdeEtP/uaN2gLJugHpfpA/u1MdF4Ifu13KjRPSTaCJKW4E50ts7t0GoY6Zhy45W3me61M=</c2pa:manifest></metadata></svg>
